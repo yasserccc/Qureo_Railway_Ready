@@ -1,3 +1,10 @@
 # Core bot and HTTP clients use Python standard library only.
 # Optional: install this only when using --cdp browser automation.
 websocket-client>=1.7,<2
+
+# OpenTelemetry tracing (exported to Railway via OTEL_* variables)
+opentelemetry-distro>=0.48b0
+opentelemetry-exporter-otlp>=1.27
+opentelemetry-instrumentation-urllib>=0.48b0
+opentelemetry-instrumentation-sqlite3>=0.48b0
+opentelemetry-instrumentation-threading>=0.48b0
