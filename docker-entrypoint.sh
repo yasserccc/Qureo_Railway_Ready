@@ -16,4 +16,4 @@ fi
 
 export DATABASE_PATH="$DATA_DIR/data.db"
 export BACKUP_DIR="$DATA_DIR/backups"
-exec python /app/railway_start.py
+exec opentelemetry-instrument python /app/railway_start.py
