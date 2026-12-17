@@ -1,0 +1,63 @@
+{
+  "first_secondary_arabic.json": {
+    "sha256": "060e9ea78f54448d0de6c3b459c89463861ed94a736de5cf57f94eace07410e6",
+    "question_count": 266,
+    "chapter_count": 42,
+    "first_chapter": 90001,
+    "last_chapter": 90042,
+    "question_types": {
+      "choice": 143,
+      "code": 99,
+      "fitb": 24
+    },
+    "source": "first secondary Arabic JavaScript map from the earlier user upload",
+    "correctness_verified": false
+  },
+  "first_secondary_english.json": {
+    "sha256": "afca675b72860775c5d563226db2dea1198b3081743bafaea35ab1062453a32d",
+    "question_count": 266,
+    "chapter_count": 42,
+    "first_chapter": 30001,
+    "last_chapter": 30042,
+    "question_types": {
+      "choice": 143,
+      "code": 99,
+      "fitb": 24
+    },
+    "source": "first secondary English map from the earlier user upload",
+    "correctness_verified": false
+  },
+  "second_secondary_javascript.json": {
+    "sha256": "77a3c7648597f373b26fc62fba1b6b8d911e07fd4a8f1d50db8854d10a57084f",
+    "question_count": 335,
+    "chapter_count": 54,
+    "first_chapter": 90001,
+    "last_chapter": 90054,
+    "question_types": {
+      "choice": 185,
+      "description": 150
+    },
+    "source": "second secondary JavaScript map from the earlier user upload",
+    "correctness_verified": false
+  },
+  "second_secondary_python.json": {
+    "sha256": "8e1b59ede0f484ddec3706c4390e271d12fd9bb49b5a49ed8f0548b463ac5e58",
+    "question_count": 153,
+    "chapter_count": 25,
+    "first_chapter": 511001,
+    "last_chapter": 511025,
+    "question_types": {
+      "choice": 85,
+      "code": 68
+    },
+    "source": "second secondary Python map from the earlier user upload",
+    "correctness_verified": false
+  },
+  "second_secondary_financial.json": {
+    "sha256": "f1f608b95b387aa4f3553b4d4e3252dbce18fd27ade72328b09c4eacab2803cc",
+    "chapter_groups": 54,
+    "test_groups": 22,
+    "mapping_entries": 654,
+    "source": "SPRIX answer map from the earlier user upload"
+  }
+}
