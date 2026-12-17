@@ -32,14 +32,17 @@ def backup_database(source_path=DEFAULT_DB, destination_path=None):
         raise FileExistsError("Backup destination already exists: %s" % destination_path)
 
     source = sqlite3.connect(str(source_path), timeout=30)
-    target = sqlite3.connect(str(destination_path), timeout=30)
+    target = None
     try:
-        source.backup(target)
+        # VACUUM INTO avoids Connection.backup(), which rejects wrapped connections
+        source.execute("VACUUM INTO ?", (str(destination_path),))
+        target = sqlite3.connect(str(destination_path), timeout=30)
         check = target.execute("PRAGMA integrity_check").fetchone()[0]
         if check != "ok":
             raise RuntimeError("Backup integrity check failed: %s" % check)
     except Exception:
-        target.close()
+        if target is not None:
+            target.close()
         source.close()
         try:
             destination_path.unlink()
