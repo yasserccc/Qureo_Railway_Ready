@@ -315,8 +315,8 @@ def _cf_block(code, txt):
 
 
 def login(c, sid, pwd):
-    code, txt = c.call(BASE + "/oauth2/password-login", "POST",
-                       {"student_id": sid, "password": pwd})
+    code, txt = c.call(PORTAL + "/oauth2/password-login", "POST",
+                   {"student_id": sid, "password": pwd})
     if _cf_block(code, txt):
         raise Blocked()
     if code not in (200, 201, 204):
