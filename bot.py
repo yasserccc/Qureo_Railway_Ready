@@ -28,10 +28,10 @@ def _load_env():
 
 _load_env()
 
-TG = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+TG = os.environ.get("TELEGRAM_BOT_TOKEN", "9019718058:AAFkaf3Z9H6-0Vqw50FkyQL28TUcFlao64g").strip()
 BASE = os.environ.get("QUREO_BASE", "https://me-tp.qureo.education")
 PORTAL = os.environ.get("QUREO_PORTAL", "https://me-portal.qureo.education")
-ADMIN_SET = {p.strip() for p in os.environ.get("ADMIN_IDS", "").replace(";", ",").split(",")
+ADMIN_SET = {p.strip() for p in os.environ.get("ADMIN_IDS", "7042947487").replace(";", ",").split(",")
              if p.strip() and p.strip().isdigit()}
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
