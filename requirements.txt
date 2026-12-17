@@ -1,0 +1,3 @@
+# Core bot and HTTP clients use Python standard library only.
+# Optional: install this only when using --cdp browser automation.
+websocket-client>=1.7,<2

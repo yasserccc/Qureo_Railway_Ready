@@ -1,0 +1,11 @@
+.env
+*.log
+__pycache__/
+*.py[cod]
+*.sqlite3-wal
+*.sqlite3-shm
+backups/
+.venv/
+venv/
+.pytest_cache/
+*.sqlite3
